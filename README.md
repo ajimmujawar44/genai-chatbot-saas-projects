@@ -45,6 +45,11 @@ A web-based chatbot with a FastAPI backend powered by Google's Gemini API.
 3. Follow that project's README for setup and run instructions.
 4. Put any required credentials in a local `.env` file. Never commit API keys or other secrets.
 
+## 🏆 Project Achievements & Contributions
+
+- **Issue Identification & Technical Investigation:** Identified and documented a limitation in the Gemini-powered chatbot affecting current-news and recent-information responses.
+- **Search Grounding Investigation:** Initiated an investigation into Google Search grounding, deployed model configuration, and runtime behavior to improve response accuracy and reliability.
+
 ## Author
 
 **Ajim Sikandar Mujawar**
