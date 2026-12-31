@@ -59,6 +59,8 @@ Data Scientist | AI/ML Engineer | Generative AI
 - GitHub: [@ajimmujawar44](https://github.com/ajimmujawar44)
 - LinkedIn: [Ajim Mujawar](https://linkedin.com/in/ajim-mujawar-data-scientist)
 
+https://ajimmujawar44.github.io/)**
+
 ## License
 
 The two standalone projects include their own MIT License files. Refer to the license provided with each project.
