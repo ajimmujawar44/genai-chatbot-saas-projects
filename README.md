@@ -61,6 +61,14 @@ Data Scientist | AI/ML Engineer | Generative AI
 
 https://ajimmujawar44.github.io/)**
 
+---
+
+## 🌐 Developer Portfolio
+
+Explore more AI/ML and Generative AI projects:
+
+**[Ajim Mujawar – Portfolio](https://ajimmujawar44.github.io/)**
+
 ## License
 
 The two standalone projects include their own MIT License files. Refer to the license provided with each project.
